@@ -4,6 +4,8 @@ A single-screen stopwatch where the **visible clock counts in 2-second steps** w
 
 ![Timer app](public/image.png)
 
+🎥 **[Watch the demo / presentation video](https://drive.google.com/file/d/1Mv8tbUv_qgNtMrYOC-pyd_88CPy_Z2Tq/view?usp=sharing)**
+
 ---
 
 ## ✨ Features
@@ -90,4 +92,6 @@ This entire app was built through a conversation with **Claude Code**. The build
 6. Make it responsive, centered, and non-scrolling; collapse everything into one card.
 7. Push to GitHub with the `gh` CLI.
 
+> 🎥 **Demo / presentation video:** https://drive.google.com/file/d/1Mv8tbUv_qgNtMrYOC-pyd_88CPy_Z2Tq/view?usp=sharing
+>
 > 📎 **Full Claude Code chat transcript:** _paste your shared chat link here_
