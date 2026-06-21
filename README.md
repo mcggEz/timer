@@ -94,4 +94,4 @@ This entire app was built through a conversation with **Claude Code**. The build
 
 > 🎥 **Demo / presentation video:** https://drive.google.com/file/d/1Mv8tbUv_qgNtMrYOC-pyd_88CPy_Z2Tq/view?usp=sharing
 >
-> 📎 **Full Claude Code chat transcript:** _paste your shared chat link here_
+> 📎 **Full Claude Code chat transcript:** [`docs/CHAT.md`](docs/CHAT.md)
